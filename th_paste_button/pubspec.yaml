@@ -1,0 +1,23 @@
+name: th_paste_button
+description: Apple's own Paste button (UIPasteControl) as a widget, and whether the clipboard holds a web link, asked without reading it.
+version: 0.1.0
+homepage: https://github.com/niktravelhunter/th-system-settings
+publish_to: none
+
+environment:
+  sdk: ">=3.7.0 <4.0.0"
+  flutter: ">=3.29.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      ios:
+        pluginClass: ThPasteButtonPlugin
